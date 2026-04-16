@@ -35,7 +35,7 @@ export default function RootLayout({
                     Dashboard
                   </a>
                   <a
-                    href="/empleados"
+                    href="/employees"
                     className="text-gray-500 hover:text-blue-600 transition-colors"
                   >
                     Empleados
