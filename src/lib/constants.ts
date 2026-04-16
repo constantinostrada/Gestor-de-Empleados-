@@ -51,9 +51,9 @@ export const DEFAULT_PAGINATION_LIMIT = 25
 
 export const ROUTES = {
   HOME: '/',
-  EMPLOYEES: '/empleados',
-  EMPLOYEE_DETAIL: (id: string) => `/empleados/${id}`,
-  EMPLOYEE_NEW: '/empleados/nuevo',
+  EMPLOYEES: '/employees',
+  EMPLOYEE_DETAIL: (id: string) => `/employees/${id}`,
+  EMPLOYEE_NEW: '/employees/nuevo',
   DEPARTMENTS: '/departamentos',
   DEPARTMENT_DETAIL: (id: string) => `/departamentos/${id}`,
   REPORTS: '/reportes',
