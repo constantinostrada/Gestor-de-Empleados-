@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1b2c3d4-0001-0001-0001-000000000001",
+    "name": "Ana García",
+    "position": "Software Engineer",
+    "department": "Tecnología",
+    "salary": 75000,
+    "hire_date": "2021-03-15"
+  },
+  {
+    "id": "a1b2c3d4-0002-0002-0002-000000000002",
+    "name": "Carlos López",
+    "position": "HR Manager",
+    "department": "Recursos Humanos",
+    "salary": 68000,
+    "hire_date": "2019-07-01"
+  },
+  {
+    "id": "a1b2c3d4-0003-0003-0003-000000000003",
+    "name": "María Rodríguez",
+    "position": "Marketing Analyst",
+    "department": "Marketing",
+    "salary": 55000,
+    "hire_date": "2022-01-10"
+  }
+]
