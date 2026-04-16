@@ -1,0 +1,222 @@
+[
+  {
+    "id": "EMP-MO0WY2W9-48DAY",
+    "firstName": "Carlos",
+    "lastName": "Davis",
+    "email": "carlos.davis@engineering.company.com",
+    "position": "Backend Developer",
+    "department": "Engineering",
+    "salary": 142000,
+    "startDate": "2026-02-20",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-WAK9",
+    "firstName": "Yasmine",
+    "lastName": "Quinn",
+    "email": "yasmine.quinn@engineering.company.com",
+    "position": "DevOps Engineer",
+    "department": "Engineering",
+    "salary": 124000,
+    "startDate": "2023-06-30",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-7ELJK",
+    "firstName": "Hannah",
+    "lastName": "Baker",
+    "email": "hannah.baker@engineering.company.com",
+    "position": "Software Engineer",
+    "department": "Engineering",
+    "salary": 131000,
+    "startDate": "2024-12-25",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-F8ED",
+    "firstName": "Ethan",
+    "lastName": "Martinez",
+    "email": "ethan.martinez@engineering.company.com",
+    "position": "Frontend Developer",
+    "department": "Engineering",
+    "salary": 116000,
+    "startDate": "2024-06-07",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-2RV7H",
+    "firstName": "Thomas",
+    "lastName": "Johnson",
+    "email": "thomas.johnson@engineering.company.com",
+    "position": "Backend Developer",
+    "department": "Engineering",
+    "salary": 121500,
+    "startDate": "2024-10-10",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-2SU4L",
+    "firstName": "George",
+    "lastName": "Chen",
+    "email": "george.chen@sales.company.com",
+    "position": "Sales Representative",
+    "department": "Sales",
+    "salary": 100000,
+    "startDate": "2025-11-29",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-9VXWS",
+    "firstName": "George",
+    "lastName": "Foster",
+    "email": "george.foster@sales.company.com",
+    "position": "Sales Analyst",
+    "department": "Sales",
+    "salary": 101000,
+    "startDate": "2025-05-22",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-730BP",
+    "firstName": "Oscar",
+    "lastName": "Vargas",
+    "email": "oscar.vargas@sales.company.com",
+    "position": "Account Executive",
+    "department": "Sales",
+    "salary": 61000,
+    "startDate": "2024-05-21",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-1X4KQ",
+    "firstName": "Alice",
+    "lastName": "Baker",
+    "email": "alice.baker@sales.company.com",
+    "position": "Sales Representative",
+    "department": "Sales",
+    "salary": 52000,
+    "startDate": "2024-01-14",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-9BWIA",
+    "firstName": "Thomas",
+    "lastName": "Davis",
+    "email": "thomas.davis@sales.company.com",
+    "position": "Business Development Rep",
+    "department": "Sales",
+    "salary": 94000,
+    "startDate": "2023-10-16",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-58I4H",
+    "firstName": "Ethan",
+    "lastName": "Kim",
+    "email": "ethan.kim@finance.company.com",
+    "position": "Budget Analyst",
+    "department": "Finance",
+    "salary": 85500,
+    "startDate": "2023-05-31",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-242RC",
+    "firstName": "Ethan",
+    "lastName": "Smith",
+    "email": "ethan.smith@finance.company.com",
+    "position": "Senior Accountant",
+    "department": "Finance",
+    "salary": 109000,
+    "startDate": "2024-07-30",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-9VIRI",
+    "firstName": "Oscar",
+    "lastName": "Williams",
+    "email": "oscar.williams@finance.company.com",
+    "position": "Senior Accountant",
+    "department": "Finance",
+    "salary": 77500,
+    "startDate": "2024-12-22",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-VEPT",
+    "firstName": "Alice",
+    "lastName": "Foster",
+    "email": "alice.foster@finance.company.com",
+    "position": "Accountant",
+    "department": "Finance",
+    "salary": 117500,
+    "startDate": "2023-09-05",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-8KWKU",
+    "firstName": "Natalie",
+    "lastName": "Evans",
+    "email": "natalie.evans@finance.company.com",
+    "position": "Financial Analyst",
+    "department": "Finance",
+    "salary": 98500,
+    "startDate": "2025-04-26",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-1GJFF",
+    "firstName": "Yasmine",
+    "lastName": "Torres",
+    "email": "yasmine.torres@hr.company.com",
+    "position": "Recruiter",
+    "department": "HR",
+    "salary": 80000,
+    "startDate": "2025-08-19",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-5084C",
+    "firstName": "Fatima",
+    "lastName": "Garcia",
+    "email": "fatima.garcia@hr.company.com",
+    "position": "Talent Acquisition Specialist",
+    "department": "HR",
+    "salary": 82500,
+    "startDate": "2025-04-24",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-5F5PS",
+    "firstName": "Sophia",
+    "lastName": "Johnson",
+    "email": "sophia.johnson@hr.company.com",
+    "position": "HR Generalist",
+    "department": "HR",
+    "salary": 73500,
+    "startDate": "2024-01-23",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-42HJP",
+    "firstName": "Carlos",
+    "lastName": "Johnson",
+    "email": "carlos.johnson@hr.company.com",
+    "position": "HR Coordinator",
+    "department": "HR",
+    "salary": 54500,
+    "startDate": "2023-07-06",
+    "isActive": true
+  },
+  {
+    "id": "EMP-MO0WY2W9-2DII6",
+    "firstName": "Diana",
+    "lastName": "Vargas",
+    "email": "diana.vargas@hr.company.com",
+    "position": "Talent Acquisition Specialist",
+    "department": "HR",
+    "salary": 63000,
+    "startDate": "2024-03-25",
+    "isActive": true
+  }
+]
