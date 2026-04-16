@@ -1,0 +1,123 @@
+[
+  {
+    "id": "EMP-001",
+    "firstName": "Ana",
+    "lastName": "García",
+    "email": "ana.garcia@empresa.com",
+    "phone": "+34 600 123 456",
+    "position": "Software Engineer",
+    "department": "Tecnología",
+    "salary": 55000,
+    "hire_date": "2021-03-15",
+    "isActive": true
+  },
+  {
+    "id": "EMP-002",
+    "firstName": "Carlos",
+    "lastName": "Martínez",
+    "email": "carlos.martinez@empresa.com",
+    "phone": "+34 600 234 567",
+    "position": "HR Manager",
+    "department": "Recursos Humanos",
+    "salary": 48000,
+    "hire_date": "2019-07-01",
+    "isActive": true
+  },
+  {
+    "id": "EMP-003",
+    "firstName": "Laura",
+    "lastName": "López",
+    "email": "laura.lopez@empresa.com",
+    "phone": "+34 600 345 678",
+    "position": "Marketing Specialist",
+    "department": "Marketing",
+    "salary": 42000,
+    "hire_date": "2022-01-10",
+    "isActive": true
+  },
+  {
+    "id": "EMP-004",
+    "firstName": "Miguel",
+    "lastName": "Sánchez",
+    "email": "miguel.sanchez@empresa.com",
+    "phone": "+34 600 456 789",
+    "position": "Sales Representative",
+    "department": "Ventas",
+    "salary": 38000,
+    "hire_date": "2020-09-20",
+    "isActive": true
+  },
+  {
+    "id": "EMP-005",
+    "firstName": "Elena",
+    "lastName": "Fernández",
+    "email": "elena.fernandez@empresa.com",
+    "phone": "+34 600 567 890",
+    "position": "Financial Analyst",
+    "department": "Finanzas",
+    "salary": 52000,
+    "hire_date": "2018-05-14",
+    "isActive": true
+  },
+  {
+    "id": "EMP-006",
+    "firstName": "David",
+    "lastName": "Rodríguez",
+    "email": "david.rodriguez@empresa.com",
+    "phone": "+34 600 678 901",
+    "position": "Senior Software Engineer",
+    "department": "Tecnología",
+    "salary": 68000,
+    "hire_date": "2017-11-30",
+    "isActive": true
+  },
+  {
+    "id": "EMP-007",
+    "firstName": "Sofía",
+    "lastName": "Jiménez",
+    "email": "sofia.jimenez@empresa.com",
+    "phone": "+34 600 789 012",
+    "position": "Operations Manager",
+    "department": "Operaciones",
+    "salary": 58000,
+    "hire_date": "2016-04-05",
+    "isActive": true
+  },
+  {
+    "id": "EMP-008",
+    "firstName": "Pablo",
+    "lastName": "González",
+    "email": "pablo.gonzalez@empresa.com",
+    "phone": "+34 600 890 123",
+    "position": "Legal Counsel",
+    "department": "Legal",
+    "salary": 72000,
+    "hire_date": "2015-08-22",
+    "isActive": false,
+    "endDate": "2023-12-31"
+  },
+  {
+    "id": "EMP-009",
+    "firstName": "Isabel",
+    "lastName": "Díaz",
+    "email": "isabel.diaz@empresa.com",
+    "phone": "+34 600 901 234",
+    "position": "Frontend Developer",
+    "department": "Tecnología",
+    "salary": 49000,
+    "hire_date": "2023-02-01",
+    "isActive": true
+  },
+  {
+    "id": "EMP-010",
+    "firstName": "Javier",
+    "lastName": "Moreno",
+    "email": "javier.moreno@empresa.com",
+    "phone": "+34 600 012 345",
+    "position": "HR Specialist",
+    "department": "Recursos Humanos",
+    "salary": 36000,
+    "hire_date": "2022-06-15",
+    "isActive": true
+  }
+]
